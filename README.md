@@ -1,5 +1,20 @@
-# C-LAB1
-The lab1 of C# course from Azure Cloud Developer 2021@ITHS
+# C# Lab 1: find numbers in a string
+
+Lab 1 of the C# course in the Azure Cloud Developer programme at IT-Högskolan (ITHS), 2021. A console application that finds every substring of digits that starts and ends with the same digit (with no other occurrence of that digit, and no non-digit characters, in between), prints the input string once per match with the match highlighted in a different colour, and finally prints the sum of all matches.
+
+`Program.cs` is the submitted solution (it uses the example input from the assignment); `Another solution.cs` is an alternative version. `Lab1.jpg` shows example output.
+
+## Running it
+
+Requirements: .NET Core 3.1 SDK (or change the target framework in `Lab1.csproj`).
+
+```bash
+dotnet run --project Lab1.csproj
+```
+
+## Assignment (Swedish)
+
+```text
 Lab1 – Hitta tal i sträng med tecken
 Skapa en konsollapplikation där användaren matar in en textsträng (string).
 Textsträngen ska sedan sökas igenom efter alla delsträngar som är tal som börjar
@@ -45,3 +60,4 @@ För godkänt:
 delsträngar som i exemplet ovan och därefter räkna ut och skriva ut total.
  Om man matar in strängen i exemplet ska man få samma output som ovan.
  Det ska även fungera generellt, oavsett vilken sträng man matar in. 
+```
